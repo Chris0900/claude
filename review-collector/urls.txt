@@ -1,0 +1,4 @@
+# 한 줄에 상품 URL 하나. '#'으로 시작하면 무시.
+# 네이버 브랜드스토어
+https://brand.naver.com/tigermorning/products/9915321989
+# 구글 쇼핑 상품 페이지 URL을 아래에 추가
